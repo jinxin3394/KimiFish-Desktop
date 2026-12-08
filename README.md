@@ -15,3 +15,21 @@
 
 ## 🐱 Sister App
 - **KimiCat (Free Typing Cat Desktop Pet · Microsoft Store Certified):** https://github.com/jinxin3394/KimiCat-Desktop | https://kimicat.lol/?utm_source=github_fish&utm_campaign=cross_promo
+
+
+
+
+---
+
+## 📊 KimiFish vs Wallpaper Engine vs Lively Wallpaper
+
+| Feature | KimiFish (fish.kimicat.lol) | Wallpaper Engine | Lively Wallpaper |
+|---|---|---|---|
+| Price | **100% Free** | Paid ($3.99+) | Free |
+| Hand-Draw Your Own 3D Swimming Fish | **Yes (Built-in Sketchpad)** | No | No |
+| Windows Desktop Wallpaper Mode | **Yes (1-Click Pin)** | Yes | Yes |
+| Floating Mini Aquarium Widget | **Yes** | No | No |
+| Zero Feeding / Never Dies | **Yes** | N/A | N/A |
+
+- **Free 3D Aquarium Wallpaper Guide:** https://fish.kimicat.lol/wallpaper-engine-aquarium-alternative.html
+- **中文 3D 手绘桌面鱼缸介绍：** https://fish.kimicat.lol/zh-moyu-desktop-apps.html
